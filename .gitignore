@@ -1,0 +1,22 @@
+# 1. Python Cache files (created automatically when you run the app)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 2. Virtual Environments (huge folders containing your installed libraries)
+.venv/
+venv/
+env/
+ENV/
+
+# 3. Secret Keys & Passwords (never upload these!)
+.env
+.streamlit/secrets.toml
+
+# 4. Operating System junk files
+.DS_Store
+Thumbs.db
+
+# 5. IDE / Editor settings (optional, but keeps the repo clean)
+.vscode/
+.idea/
