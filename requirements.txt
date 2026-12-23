@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+networkx
+scipy
+matplotlib
+requests
+biopython
